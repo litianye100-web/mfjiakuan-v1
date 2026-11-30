@@ -6,14 +6,6 @@ log-level: info
 proxies:
 - name: 🇻🇳 VN 01 - xiaohe
   type: vless
-  server: 150.95.109.109
-  port: 2086
-  uuid: b83faafc-cbb7-4655-99d4-2c4c39a49d1b
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇻🇳 VN 02 - xiaohe
-  type: vless
   server: 221.133.21.135
   port: 8444
   uuid: 2144e802-a64f-4261-af53-41309fee1d99
@@ -26,7 +18,7 @@ proxies:
     path: /tk
     headers:
       Host: 221.133.21.135
-- name: 🇻🇳 VN 03 - xiaohe
+- name: 🇻🇳 VN 02 - xiaohe
   type: vless
   server: 221.133.21.135
   port: 8444
@@ -47,7 +39,6 @@ proxy-groups:
   - AUTO
   - 🇻🇳 VN 01 - xiaohe
   - 🇻🇳 VN 02 - xiaohe
-  - 🇻🇳 VN 03 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -55,6 +46,5 @@ proxy-groups:
   proxies:
   - 🇻🇳 VN 01 - xiaohe
   - 🇻🇳 VN 02 - xiaohe
-  - 🇻🇳 VN 03 - xiaohe
 rules:
 - MATCH,PROXIES

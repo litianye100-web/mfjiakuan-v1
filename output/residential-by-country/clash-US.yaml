@@ -15,18 +15,18 @@ proxies:
   servername: germanyhetz.onlineblog.ir
 - name: 🇺🇸 美国 (United States) 02 (家宽) - xiaohe
   type: vless
-  server: cdn.664667.xyz
-  port: 443
-  uuid: fa9e2f53-e59c-44c6-8799-c33bb59aa42f
+  server: 172.66.47.45
+  port: 2083
+  uuid: d342d11e-d424-4583-b36e-524ab1f0afa4
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: baoke.664667.xyz
+  servername: wk1.f1w.de5.net
   network: ws
   ws-opts:
-    path: /u/special/video/HUNNHEIDFwkPFkZNEw8YFhZFSEpZWFRIQQkRFBJbG01DRFMVFRZWF1ZEDxFbFVsbTw9cWxBCQ1laXBsXQUVDDFUMAFZYAApQU09WFVcIUkQDC1BNQQEWRAxEWRoNCAAcWk4=
+    path: /
     headers:
-      Host: baoke.664667.xyz
+      Host: wk1.f1w.de5.net
 proxy-groups:
 - name: PROXIES
   type: select

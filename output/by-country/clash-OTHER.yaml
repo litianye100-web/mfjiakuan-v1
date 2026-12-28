@@ -6,48 +6,6 @@ log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - xiaohe
   type: vless
-  server: cloudflare.182682.xyz
-  port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xx.jimobenpao.com
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: xx.jimobenpao.com
-- name: 🌐 其他地区 (Other) 02 - xiaohe
-  type: vless
-  server: 104.25.240.209
-  port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xx.jimobenpao.com
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: xx.jimobenpao.com
-- name: 🌐 其他地区 (Other) 03 - xiaohe
-  type: vless
-  server: 172.67.67.89
-  port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xx.jimobenpao.com
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: xx.jimobenpao.com
-- name: 🌐 其他地区 (Other) 04 - xiaohe
-  type: vless
   server: eu02.123450908.xyz
   port: 2052
   uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
@@ -59,23 +17,79 @@ proxies:
     path: /rain1226
     headers:
       Host: eu02.123450908.xyz
+- name: 🌐 其他地区 (Other) 02 - xiaohe
+  type: vless
+  server: 172.64.146.66
+  port: 443
+  uuid: 16e80f38-e97e-4b14-ba89-77d87a3e637f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ex3r.qzz.io
+  network: ws
+  ws-opts:
+    path: /sg-orcl
+    headers:
+      Host: ex3r.qzz.io
+- name: 🌐 其他地区 (Other) 03 - xiaohe
+  type: vless
+  server: 172.67.156.147
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: jp3.yohototo.top
+  network: ws
+  ws-opts:
+    path: /tyxyws?ed#Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
+    headers:
+      Host: jp3.yohototo.top
+- name: 🌐 其他地区 (Other) 04 - xiaohe
+  type: vless
+  server: 104.18.41.190
+  port: 443
+  uuid: 16e80f38-e97e-4b14-ba89-77d87a3e637f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ex3r.qzz.io
+  network: ws
+  ws-opts:
+    path: /sg-orcl
+    headers:
+      Host: ex3r.qzz.io
 - name: 🌐 其他地区 (Other) 05 - xiaohe
   type: vless
-  server: xx.jimobenpao.com
+  server: 104.20.28.233
   port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  uuid: e081da45-9fae-4687-9376-f9a6a0dbbe83
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xx.jimobenpao.com
+  servername: e33xr.qzz.io
   network: ws
   ws-opts:
-    path: /
+    path: /id-amz
     headers:
-      Host: xx.jimobenpao.com
+      Host: e33xr.qzz.io
 - name: 🌐 其他地区 (Other) 06 - xiaohe
   type: vless
-  server: www.wto.org
+  server: 172.64.147.154
+  port: 443
+  uuid: 5dc15e15-f285-4a9d-959b-0e4fbdd77b63
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: powered-by-surena.configfarsi695fcfe8a2e58.workers.dev
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: powered-by-surena.configfarsi695fcfe8a2e58.workers.dev
+- name: 🌐 其他地区 (Other) 07 - xiaohe
+  type: vless
+  server: 104.25.244.43
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -87,25 +101,9 @@ proxies:
     path: /
     headers:
       Host: xx.jimobenpao.com
-- name: 🌐 其他地区 (Other) 07 - xiaohe
-  type: vmess
-  server: 188.114.96.3
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: v2ray1.dozapp.xyz
-  network: ws
-  ws-opts:
-    path: /lMnsZUN4/
-    headers:
-      Host: v2ray1.dozapp.xyz
 - name: 🌐 其他地区 (Other) 08 - xiaohe
   type: vless
-  server: xx.jimobenpao.com
+  server: www.hltv.org
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -119,35 +117,35 @@ proxies:
       Host: xx.jimobenpao.com
 - name: 🌐 其他地区 (Other) 09 - xiaohe
   type: vless
-  server: 104.17.135.4
+  server: 162.159.228.255
   port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  uuid: b135a1e0-ebdb-4d46-b3fa-bd1e78580244
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xx.jimobenpao.com
+  servername: wjwkhoaftdgrt8qus.mp8pmwdgwf3sdapasouszjobjr57nrxxgtx9n.workers.dev
   network: ws
   ws-opts:
-    path: /
+    path: /@Marisa_kristi
     headers:
-      Host: xx.jimobenpao.com
+      Host: wjwkhoaftdgrt8qus.mp8pmwdgwf3sdapasouszjobjr57nrxxgtx9n.workers.dev
 - name: 🌐 其他地区 (Other) 10 - xiaohe
   type: vless
-  server: time.is
+  server: 172.64.149.65
   port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  uuid: 5dc15e15-f285-4a9d-959b-0e4fbdd77b63
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xx.jimobenpao.com
+  servername: powered-by-surena.configfarsi695fcfe8a2e58.workers.dev
   network: ws
   ws-opts:
     path: /
     headers:
-      Host: xx.jimobenpao.com
+      Host: powered-by-surena.configfarsi695fcfe8a2e58.workers.dev
 - name: 🌐 其他地区 (Other) 11 - xiaohe
   type: vless
-  server: 104.18.8.55
+  server: 104.21.90.210
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -161,35 +159,7 @@ proxies:
       Host: xx.jimobenpao.com
 - name: 🌐 其他地区 (Other) 12 - xiaohe
   type: vless
-  server: 104.21.70.21
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: jp3.yohototo.top
-  network: ws
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: 🌐 其他地区 (Other) 13 - xiaohe
-  type: vless
-  server: 162.159.249.219
-  port: 443
-  uuid: b538377e-c372-414d-bd02-becfed21852f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: shazam.wbciran.com
-  network: ws
-  ws-opts:
-    path: /u7HtaBd
-    headers:
-      Host: shazam.wbciran.com
-- name: 🌐 其他地区 (Other) 14 - xiaohe
-  type: vless
-  server: 104.17.139.125
+  server: 172.64.145.58
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -218,8 +188,6 @@ proxy-groups:
   - 🌐 其他地区 (Other) 10 - xiaohe
   - 🌐 其他地区 (Other) 11 - xiaohe
   - 🌐 其他地区 (Other) 12 - xiaohe
-  - 🌐 其他地区 (Other) 13 - xiaohe
-  - 🌐 其他地区 (Other) 14 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -237,7 +205,5 @@ proxy-groups:
   - 🌐 其他地区 (Other) 10 - xiaohe
   - 🌐 其他地区 (Other) 11 - xiaohe
   - 🌐 其他地区 (Other) 12 - xiaohe
-  - 🌐 其他地区 (Other) 13 - xiaohe
-  - 🌐 其他地区 (Other) 14 - xiaohe
 rules:
 - MATCH,PROXIES

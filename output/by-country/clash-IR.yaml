@@ -4,31 +4,26 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇸🇮 SI 01 - xiaohe
+- name: 🇮🇷 IR 01 - xiaohe
   type: vless
-  server: 157.90.163.56
+  server: 5.61.28.51
   port: 443
-  uuid: fc66f21f-419c-41ff-8753-2c4c96a29dfd
+  uuid: eaeb9077-b90c-45e3-a52c-da847f5f86d7
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: nam.node-37.ir
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: nam.node-37.ir
+  servername: v5p.sabermusic.ir
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇸🇮 SI 01 - xiaohe
+  - 🇮🇷 IR 01 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇸🇮 SI 01 - xiaohe
+  - 🇮🇷 IR 01 - xiaohe
 rules:
 - MATCH,PROXIES

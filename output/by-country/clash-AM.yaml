@@ -4,26 +4,31 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇮🇷 IR 01 - xiaohe
+- name: 🇦🇲 AM 01 - xiaohe
   type: vless
-  server: 5.61.28.51
+  server: 31.97.58.104
   port: 443
-  uuid: eaeb9077-b90c-45e3-a52c-da847f5f86d7
+  uuid: f034d04f-b831-45b5-b12e-837b92545636
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: v5p.sabermusic.ir
+  servername: build-relay-c38080.z0t0dt2rdg.workers.dev
+  network: ws
+  ws-opts:
+    path: /?ed=2560&cc=NL&sb=1
+    headers:
+      Host: build-relay-c38080.z0t0dt2rdg.workers.dev
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇮🇷 IR 01 - xiaohe
+  - 🇦🇲 AM 01 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇮🇷 IR 01 - xiaohe
+  - 🇦🇲 AM 01 - xiaohe
 rules:
 - MATCH,PROXIES
